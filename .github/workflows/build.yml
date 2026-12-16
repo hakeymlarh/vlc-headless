@@ -26,4 +26,4 @@ jobs:
           context: .
           platforms: linux/amd64,linux/arm64
           push: true
-          tags: ghcr.io/hakeymlarh/vlc-headless:1.0.0
+          tags: ghcr.io/hakeymlarh/vlc-headless:1.0.1
